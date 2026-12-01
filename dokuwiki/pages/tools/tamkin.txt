@@ -1,0 +1,8 @@
+====== TAMkin: A Package for Vibrational Analysis and Chemical Kinetics ======
+
+TAMkin is a post-processing toolkit for normal mode analysis, thermochemistry and reaction kinetics. It uses a Hessian computation from a standard computational chemistry program as its input. CHARMM, CP2K, CPMD, GAMESS, GAUSSIAN, QCHEM and VASP are supported. Multiple methods are implemented to perform a normal mode analysis (NMA). The frequencies from the NMA can be used to construct a molecular partition function to derive thermodynamic and kinetic parameters.
+
+{{ :tools:tamkin_workflow.png?400 |}}
+
+
+For more information about TAMkin check [[doi>10.1021/ci100099g]] or visit [[http://molmod.github.io/tamkin/]].

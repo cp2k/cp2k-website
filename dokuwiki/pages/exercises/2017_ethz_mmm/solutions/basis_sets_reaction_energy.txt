@@ -1,0 +1,46 @@
+====== Basis Sets ======
+
+^ Basis Set ^ Energy H ^ Energy H$_2$ ^ Distance H$_2$ [Å]     ^ Binding Energy ^
+|    pc-0   |  -0.4964 |     -1.12067 |          0.740         |      -0.12796  |
+|    pc-1   |  -0.4986 |     -1.13032 |          0.741         |      -0.13314  |
+|    pc-2   |  -0.4999 |     -1.13325 |          0.734         |      -0.13349  |
+
+
+  * ''pc-0'' has two s-type functions.
+  * ''pc-1'' has 2 s-type and one p-type function
+  * ''pc-2'' has 3 s-type and 2 p-type and 1 d-type function
+
+The isolated atoms have symmetric (s-shaped) electron densities. However, for forming the H$_2$ bond the p-shaped functions are required. Hence, the energy of H$_2$ decreases considerably when p-functions are added.
+
+====== Reaction Energy ======
+
+In this exercise the reaction energy of the **methane combustion** was calculated:
+\[ CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O \]
+
+^  Species       ^  Total Energy  ^
+|  CH$_4$        |       -40.1884 |
+|  O$_2$         |      -149.5720 |
+|  H$_2$O        |       -76.0046 |
+|  CO$_2$        |      -187.5891 |    
+
+Reaction energy:
+\[ \sum E_\text{products} -  \sum E_\text{rectants} = \left (2\cdot E_{H_2O} + E_{CO_2} \right) - \left(E_{CH_4} + 2\cdot E_{O_2}\right) = -0.267 \, \mathrm{a.u.} \]
+
+==== Bonus Question ====
+
+^  Species        ^  Total Energy  ^
+|  O$_2$ triplet   |  -149.5720     |
+|  O$_2$ singlet  |  -149.4883     |
+|  difference     |     0.0837     |
+
+
+{{:exercises:2016_ethz_mmm:o3.png?800|}}
+
+Why are they called singlet and triplet? \\
+It depends on the total spin multiplicity:\\
+**Multiplicity = 2S+1** \\
+**S=total spin number** \\
+2 paired electrons : S=0 → M=1 \\
+2 unpaired electrons : S=1 → M=3
+
+Singlet Energy lower (more stable) than triplet (Hund's rule)

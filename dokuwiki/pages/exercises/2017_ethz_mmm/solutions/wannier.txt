@@ -1,0 +1,14 @@
+====== Maximally Localized Wannier Functions ======
+
+  * Maximally localized Wannier Functions are geometrically transofrmed to be maximally localized on a center, that can be seen as the center of the orbital. They facilitate the understanding of the molecular structure.
+
+  * There are as many WFs as MOs.
+
+  * The position of the center tells us if the electronic density corresponds to:  
+           * LONE PAIR = density on a single atom, no correspondence to any bond
+           * SINGLE ($\sigma$) bond: density between two atoms, in plane
+           * DOUBLE ($\pi$) bond : density between two atoms, out of  plane
+
+| {{ :exercises:2014_ethz_mmm:solutions:caf1.gif?300 |}} | {{ :exercises:2014_ethz_mmm:solutions:caf2.gif?300 |}} | {{ :exercises:2014_ethz_mmm:solutions:centers.png?300 |}}|
+
+| {{ :exercises:2014_ethz_mmm:solutions:water.jpg?300 |}} | {{ :exercises:2014_ethz_mmm:solutions:water2.jpg?300 |}} | {{ :exercises:2014_ethz_mmm:solutions:water3.jpg?300 |}}|

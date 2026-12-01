@@ -1,0 +1,21 @@
+====== CP2K UK Users Meeting 2017 ======
+Material from the Fourth Annual CP2K UK Users Meeting, held at the Edinburgh University on 9th January 2017.
+
+===== Slides =====
+
+  * {{events:2017_user_meeting:cp2k-uk-2017-bethune.pdf|Introduction & CP2K-UK Update}}, Iain Bethune
+  * {{events:2017_user_meeting:cp2k-uk-2017-hutter.pdf|CP2K: Selected Developments}}, Jürg Hutter
+  * {{events:2017_user_meeting:cp2k-uk-2017-slater.pdf|An illustrated and illustrative tour of recent work with CP2K}}, Ben Slater
+  * Time Dependent DFT calculations with CP2K, Matt Watkins
+  * {{events:2017_user_meeting:cp2k-uk-2017-ruggiero.pdf|Probing the Origins of Intermolecular Vibrational and Relaxational Dynamics in Organic Solids with CP2K }}, Michael Ruggiero
+  * {{events:2017_user_meeting:cp2k-uk-2017-cheng.pdf|Calculation of redox potentials and pKa’s using DFTMD}}, Jun Cheng
+
+
+===== Lightning Talks =====
+  * {{events:2017_user_meeting:cp2k-uk-2017-razak.pdf|Razak El-Maslmane}}
+  * {{events:2017_user_meeting:cp2k-uk-2017-dibya.pdf|Dibyajyoti Ghosh}}
+  * {{events:2017_user_meeting:cp2k-uk-2017-holmberg.pdf|Nico Holmberg}}
+  * {{events:2017_user_meeting:cp2k-uk-2017-zheng.pdf|Zheng Jiang}}
+  * {{events:2017_user_meeting:cp2k-uk-2017-ling.pdf|Sanliang Ling}}
+  * {{events:2017_user_meeting:cp2k-uk-2017-reid.pdf|Fiona Reid}}
+  * {{events:2017_user_meeting:cp2k-uk-2017-vonrudorff.pdf|Guido Falk von Rudorff}}

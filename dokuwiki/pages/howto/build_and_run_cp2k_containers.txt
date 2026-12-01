@@ -1,0 +1,10 @@
+====== Build and run CP2K containers ======
+
+
+==== Containers for testing CP2K ====
+
+The regression tests of the [[https://dashboard.cp2k.org/index.html|CP2K dashboard]] are mostly built and run using docker containers. The corresponding docker files for the CP2K tests and a usage description can be found [[https://github.com/mkrack/cp2k/tree/master/tools/docker|here]].
+
+==== CP2K production containers ====
+
+The docker files for the CP2K production containers are maintained in a separate repository called [[https://github.com/cp2k/cp2k-containers|cp2k-containers]]. The corresponding CP2K images can be downloaded [[https://hub.docker.com/r/cp2k/cp2k/tags/|here]] from Docker Hub. Check [[https://github.com/cp2k/cp2k-containers#readme|this README]] for more details.

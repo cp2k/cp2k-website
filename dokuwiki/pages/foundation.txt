@@ -1,0 +1,35 @@
+====== CP2K Foundation ======
+
+The CP2K Foundation is an association that was founded in Zürich on November 30, 2015 by Jürg Hutter, Joost VandeVondele, and Ole Schütt. 
+
+**The purpose of the CP2K Foundation is to promote the CP2K software project and to protect its open nature.**
+
+The inner workings of the foundation are governed by its [[foundation:statutes| statutes ]].
+
+For questions please send an email to [[foundation@cp2k.org]].
+
+===== Members =====
+
+The CP2K Foundation can be joined by all natural or legal persons, who support its cause. Current members are:
+
+  * <WRAP>
+{{:foundation:uzh_logo.png?nolink&150|}}\\
+**Computational Chemistry (Prof. Dr. Jürg Hutter)**
+</WRAP>
+  * <WRAP>
+{{:foundation:uni_paderborn_logo.png?nolink&150|}}\\
+**Paderborn Center for Parallel Computing (Prof. Dr. Christian Plessl)**
+</WRAP>
+  * <WRAP>
+{{:foundation:psi_logo.png?nolink&150|}}\\
+**Multiscale Materials Modelling (Dr. Matthias Krack)**
+</WRAP>
+  * <WRAP>
+{{:foundation:casus_logo.png?nolink&150|}}\\
+**Center for Advanced System Understanding (Prof.  Dr. Thomas D. Kühne)**
+</WRAP>
+  * <WRAP>
+{{:foundation::universitaet_regensburg_logo.png?nolink&150|}}\\
+**Computational Electronic Structure Theory (Dr. Jan Wilhelm)**
+</WRAP>
+  * **Dr. Ole Schütt**

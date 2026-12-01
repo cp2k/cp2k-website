@@ -1,0 +1,3 @@
+====== How to Compile CP2K with CUDA Support ======
+
+This has been moved to [[https://manual.cp2k.org/trunk/technologies/accelerators/index.html]].

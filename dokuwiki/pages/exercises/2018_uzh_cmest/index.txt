@@ -1,0 +1,63 @@
+====== Exercises ======
+
+The following exercises are part of the the course [[https://studentservices.uzh.ch/uzh/anonym/vvz/index.html#/details/2018/003/SM/50806223 | CHE 437 Condensed Matter Electronic Structure Theory]] held at University Zürich during the fall semester 2018. 
+
+[[faq|Frequently Asked Questions]]
+
+
+
+===== Exercise 0 =====
+
+  - [[login|Login and running commands]]
+  - [[first_simulation_run|First simulation run]]
+hand-in date: 2018-09-26
+===== Exercise 1 =====
+
+  - [[basic_electronic_structure|Basic electronic structure calculation]]
+
+hand-in date: 2018-10-03
+
+===== Exercise 2 =====
+
+  - [[electronic_structure_dft|Electronic structure calculation using DFT]]
+
+hand-in date: 2018-10-10
+
+===== Exercise 3 =====
+
+  - [[geometry_optimization|Geometry optimization using DFT]]
+  - [[calculation_pbc|Calculations with Periodic Boundary Conditions]]
+
+hand-in date: 2018-10-17
+
+===== Exercise 4 =====
+
+  - [[PDOS|Projected density of states and Band structure for WO$_3$]]
+
+
+hand-in date: 2018-10-24
+
+===== Exercise 5 =====
+
+  - [[path_optimization_neb|Path optimization using NEB]]
+  - Exercise 4 if not already finished
+
+hand-in date: 2018-10-31
+
+===== Exercise 6 =====
+
+  - [[phonon_calculation|Phonon band structure calculation using CP2K and Phonopy]]
+  - [[defects_in_silicon|Analyzing defects in bulk silicon]]
+
+hand-in date: 2018-11-7
+
+===== Exercise 7 =====
+  - [[Adsorption|Adsorption on Graphene]]
+  - [[stm|Simulation of STM images]]
+
+hand-in date: 2018-11-14
+
+===== Research Projects =====
+  - [[rp|Useful tools]]
+
+presentation date: TBA

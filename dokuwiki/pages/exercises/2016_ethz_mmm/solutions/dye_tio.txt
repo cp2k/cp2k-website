@@ -1,0 +1,24 @@
+====== Solutions: Dye anchoring to TiO$_2$ ======
+
+\begin{align}
+E_\text{mode 1} & = -3302.144 \text{ a.u.} \\
+E_\text{mode 2} & = -3302.139 \text{ a.u.} \\
+E_\text{slab}   & = -3256.297 \text{ a.u.} \\
+E_\text{acid}   & =   -45.830 \text{ a.u.}
+\end{align}
+
+\begin{align}
+E_\text{bind 1} & = -0.018  \text{ a.u.} = -0.49 eV\\
+E_\text{bind 2} & = -0.012  \text{ a.u.} = -0.32 eV
+\end{align}
+
+The second binding mode is less stable although it creates three covalent bonds, because it deforms the TiO$_2$ crystal structure.
+
+
+{{ :exercises:2014_ethz_mmm:solutions:modes.png?600 |}}
+
+
+
+<note important>VMD does not show proper chemical bonds; it only connects atoms within a certain range. To correctly state the presece of a bond the orbital shape has to be taken into consideration. </note>
+
+{{ :exercises:2014_ethz_mmm:solutions:image_cube.jpg?300 |}}

@@ -1,0 +1,7 @@
+~~NOCACHE~~
+
+====== Frequently Asked Questions ======
+
+This page is a collection of questions that occur from time to time.
+
+<nspages faq -h1 -simpleList -textPages="" >

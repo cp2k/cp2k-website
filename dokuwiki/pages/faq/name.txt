@@ -1,0 +1,3 @@
+====== What does the name CP2K stand for? ======
+
+The name is derived from the CPMD code and the original meaning was the CP (Car-Parrinello = ab initio MD) code for the new Millenium. Never mind that we didn't implement the CP method.

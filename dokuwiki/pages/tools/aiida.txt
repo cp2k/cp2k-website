@@ -1,0 +1,7 @@
+====== AiiDA Workflow and Provenance Engine ======
+
+{{ :tools:aiida_transparent_logo.png?nolink&400 |}}
+
+AiiDA is a flexible and scalable informatics' infrastructure to manage, preserve, and disseminate the simulations, data, and workflows of modern-day computational science. Able to store the full provenance of each object, and based on a tailored database built for efficient data mining of heterogeneous results, AiiDA gives the user the ability to interact seamlessly with any number of remote HPC resources and codes, thanks to its flexible plugin interface and workflow engine for the automation of complex sequences of simulations. [[doi>10.1016/j.commatsci.2015.09.013]]
+
+For more information see: https://github.com/aiidateam/aiida-cp2k and http://aiida.net .

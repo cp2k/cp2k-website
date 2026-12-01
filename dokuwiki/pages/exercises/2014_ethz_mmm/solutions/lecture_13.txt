@@ -1,0 +1,21 @@
+====== Free Energy Profile of NaCl Dissociation ======
+
+===== Task 1 + 2 =====
+| Potential Energy Profile                                    | Free Energy Profile at 1K                                |
+| {{nacl_gasphase_epot_profile.png?400|}} | {{nacl_gasphase_fe_profile.png?400|}}| 
+
+After shifting the free energy profile appropriately (e.g. their tails) the two profiles match. This is the expected behavior since at 1K there is virtually not entropy contribution to the free energy.
+
+{{nacl_gasphase_profiles.png|}}
+
+
+===== Task 3 =====
+
+Lagrange multiplier of NaCl in water at 350K and restrained at a distance of 2.9 Angstrom: 0.00284521 Hartree/bohr.
+
+The resulting free energy profile for the NaCl dissociation in water:
+
+$ E_{diss} = 3.75 \times 10^{-3} a_0  = $
+
+{{nacl_in_water_fe_profile.png|}}
+

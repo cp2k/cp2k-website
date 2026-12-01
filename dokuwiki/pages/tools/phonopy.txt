@@ -1,0 +1,8 @@
+====== Phonopy ======
+
+{{ :tools:phonopy_band.png?nolink&400 |}}
+
+Phonopy is an open source package for phonon calculations at harmonic and quasi-harmonic levels.
+
+For more information see https://phonopy.github.io/phonopy/cp2k.html.
+

@@ -1,0 +1,16 @@
+====== CP2K User Tutorial 2017 ======
+
+The following exercises are part of the the course [[https://www.cp2k.org/events:2017_user_tutorial:about| CP2K User Tutorial 2017 on “Advanced ab-initio MD methods”]] held during July 12-14, 2017 at University of Zurich (Campus Irchel)
+
+
+[[Login | Login and running commands]]
+===== Hand-on Exercises  =====
+   - [[hybrid|Hybrid functionals and ADMM method]]
+   - [[GAPW|GAPW method and X-ray absorption spectra]]
+   - [[WFC|MP2 and RPA methods]]
+   - [[GW|GW method for electronic levels]]
+  
+
+
+
+

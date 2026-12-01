@@ -1,0 +1,40 @@
+====== Lecture 6 Solutions======
+===== Basis Sets =====
+
+Binding energy of $H_2$ with the pc-2 basis set:
+\[ E_\text{bind} = E(H_2) - 2 \cdot E(H)  = -1.13 \text{ a.u.} - 2\cdot (-0.5 \text{ a.u.}) = -0.13 \text{ a.u.} = -81.5 \frac{ \text{kcal}}{\text{mol}}\]
+
+[[wp>Bond-dissociation_energy#Tabulated_data|Literature value]]:  $E_\text{bind} = -104\frac{\text{kcal}}{\text{mol}}$.
+
+
+===== Reaction Energy of Methane =====
+
+\begin{align}
+E_{H_2O} &= -76.00 \text{ a.u.}\\
+E_{CO_2} &= -187.59 \text{ a.u.}\\
+E_{CH_4} &= -40.188 \text{ a.u.}\\
+E_{O_2}  &= -149.52 \text{ a.u.}
+\end{align}
+
+\[ E_\text{combust} = \left (2\cdot E_{H_2O} + E_{CO_2} \right) - \left(E_{CH_4} + 2\cdot E_{O_2}\right) = -0.27 \text{ a.u.} = -166.8  \frac{\text{kcal}}{\text{mol}} \]
+
+[[wp>Methane#Combustion | Literature value]] : $E_\text{combust} = −891 \frac{ \text{kJ}}{\text{mol}} = -212 \frac{\text{kcal}}{\text{mol}} $
+
+
+$\Delta E (O_T-O_S) = -0.0837 a.u = 52.5 \frac{\text{kcal}}{\text{mol}} =  544 nm $ 
+\\ → solar radiation can exicte $^3O$ to $^1O$
+  
+
+===== MOs of ethene =====
+
+
+HOMO = $\pi $  orbital  =  -0.37089 $E_H$ = -10.09 eV  \\
+LUMO = $ \pi*$ orbital  =   0.18094 $E_H$ =  +4.92 eV  \\
+→ Band gap = 0.5518 $E_H$ =  15.02 eV
+
+
+{{ :exercises:2014_ethz_mmm:solutions:plot_homo-lumo.jpg?600 |}}
+
+{{:exercises:2014_ethz_mmm:solutions:homo.gif?300 |}}   {{:exercises:2014_ethz_mmm:solutions:lumo.gif?300|}}
+
+{{ :exercises:2014_ethz_mmm:solutions:ethylene_bonding.jpg?600 |}}

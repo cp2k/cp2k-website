@@ -1,0 +1,18 @@
+Dear new user, welcome to CP2K !
+
+====== If you want to use CP2K.... ======
+You can simply install CP2K from a [[download#from_a_distribution | distribution]] or download the [[http://github.com/cp2k/cp2k | source code]] and compile it yourself. For more information see our [[download]] page.
+
+====== If you want to ask questions about CP2K... ======
+You can ask questions about CP2K usage in our Google groups. To join the group do the following:
+
+
+^ 1: Goto our Google group.  ^ 2: Sign in with your Google account.  ^ 3: Apply to join and wait for approval.  ^
+| **[[ http://groups.google.com/group/cp2k]] ** | {{ :cp2k_groups_registration1.png?nolink&400 |}} | {{ :cp2k_groups_registration2.png?nolink&400 |}}|
+
+
+====== If you want to contribute to the CP2K wiki... ======
+
+In order to contribute to the wiki you will need an account. To request a new account simply send an email to [[wikimaster@cp2k.org]].
+
+

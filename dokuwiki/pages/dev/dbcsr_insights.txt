@@ -1,0 +1,9 @@
+====== DBCSR Insights ======
+
+
+==== Assumed square matrix with 20x20 matrix with 5x5 blocks and a 2x2 processor grid ====
+ 
+{{ ::dbcsr_dist.png?nolink&500 |}}
+
+
+{{ ::dbcsr_blocks.png?nolink&500 |}}

@@ -1,0 +1,8 @@
+====== How large is CP2K's user base? ======
+
+There is no requirement to register for using CP2K, and the code is freely available in various ways. This makes it difficult to gather accurate usage stats. To provide feedback to funding agencies we therefor look at citations of method papers, or look at website access. The latter info can be found here:
+
+  * [[ https://awstats.cp2k.org/www.cp2k.org/ | Main site ]]
+  * [[ https://awstats.cp2k.org/manual.cp2k.org/ | Manual site ]]
+  * [[ https://www.cp2k.org/static/download_stats.html | Downloads ]] 
+

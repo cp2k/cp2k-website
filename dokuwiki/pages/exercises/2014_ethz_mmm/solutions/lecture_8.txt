@@ -1,0 +1,26 @@
+====== Lecture 8 Solutions======
+
+=====  Hartree-Fock exchange for the dihydrogen cation=====
+Insights into Current Limitations of Density Functional Theory [[doi>10.1126/science.1158722]]
+{{ h2ion.png |}}
+
+
+
+===== TiO2 Band Gap as a function of %hfx =====
+The relation between $ \% hfx $ and $E_{gap}$  is linear: 
+$$ E_{gap} (eV) = 2.06 + 0.09 \times (\% hfx) $$
+
+The amount of exchange needed to reproduce the experimental band gap is 12% 
+
+{{ tio2_gao.jpg?600 |}}
+
+
+===== Binding Energy of the Benzene Dimer =====
+
+^ Method^ $E_{benzene} $ (a.u.)  ^ $E_{dimer}$ (a.u.) ^ $E_{binding}$ (a.u.) ^ Distance (Å) ^
+| PBE | -37.594 | -75.189 (-75.188) | -0.001 (0.00) | 2.82 (null)| 
+| PBE-dftd3 | -37.597 | -75.199 | -0.004 | 3.65 |
+| MP2 |-37.433 | -74.876 | -0.010 | 3.27 | 
+
+
+{{ benz_stacking.png?800 |}}

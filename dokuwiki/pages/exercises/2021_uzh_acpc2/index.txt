@@ -1,0 +1,28 @@
+====== Exercises ======
+
+The following exercises are part of the course [[| Advanced concepts of Physical Chemistry II: Statistical Mechanics and Molecular Simulations]] held at University Zürich during the spring semester 2021. 
+
+Please send the report in **PDF** format to the teaching assistant before the indicated deadline.
+ 
+===== Exercise 0 =====
+
+[[login| login to local cluster TCOPT7]]
+
+[[installation| cp2k calculation and visualization]]
+
+
+===== Exercise 1 =====
+
+[[EX01| Lennard-Jones liquids]]
+
+Deadline: May 6th, 2021
+
+===== Exercise 2 =====
+[[EX02| Molecular solutions]]
+
+Deadline: May 27th, 2021
+
+===== Exercise 3 =====
+[[EX03| Nudged elastic band and free energy calculations]]
+
+Deadline: June 3rd, 2021
