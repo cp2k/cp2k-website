@@ -1,0 +1,58 @@
+---
+import { getCollection, render } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import WikiLayout from '../layouts/WikiLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('wiki');
+  const occupiedSlugs = new Set(
+    entries.map((entry) => entry.data.dokuwikiId.replace(/:/g, '/')),
+  );
+  const paths: Array<{
+    params: { slug: string | undefined };
+    props: { entry: CollectionEntry<'wiki'> };
+  }> = [];
+
+  const homeEntry =
+    entries.find((e) => e.data.dokuwikiId === 'about') ??
+    entries.find((e) => e.data.dokuwikiId === 'start');
+  if (homeEntry) {
+    paths.push({ params: { slug: undefined }, props: { entry: homeEntry } });
+  }
+
+  for (const entry of entries) {
+    const pid = entry.data.dokuwikiId;
+    const slug = pid.replace(/:/g, '/');
+
+    paths.push({ params: { slug }, props: { entry } });
+
+    if (pid.endsWith(':index') || pid.endsWith(':start')) {
+      const parentSlug = pid.slice(0, pid.lastIndexOf(':')).replace(/:/g, '/');
+      if (parentSlug && !occupiedSlugs.has(parentSlug)) {
+        occupiedSlugs.add(parentSlug);
+        paths.push({ params: { slug: parentSlug }, props: { entry } });
+      }
+    }
+  }
+
+  return paths;
+}
+
+interface Props {
+  entry: CollectionEntry<'wiki'>;
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+---
+
+<WikiLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  movedTo={entry.data.movedTo}
+  hideToc={entry.data.hideToc}
+  lastModified={entry.data.lastModified}
+  headings={headings}
+>
+  <Content />
+</WikiLayout>
