@@ -1,0 +1,160 @@
+---
+import type { MarkdownHeading } from 'astro';
+import 'katex/dist/katex.min.css';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  movedTo?: string;
+  hideToc?: boolean;
+  lastModified?: string;
+  headings?: MarkdownHeading[];
+}
+
+const {
+  title,
+  description,
+  movedTo,
+  hideToc = false,
+  lastModified,
+  headings = [],
+} = Astro.props;
+
+const tocHeadings = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
+const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
+
+const navSections = [
+  {
+    heading: 'CP2K',
+    links: [
+      { label: 'About', href: '/' },
+      { label: 'Science', href: '/science' },
+      { label: 'Videos', href: 'https://www.youtube.com/@CP2K' },
+      { label: 'Features', href: '/features' },
+      { label: 'Download', href: '/download' },
+      { label: 'News', href: '/news' },
+      { label: 'Positions', href: '/positions' },
+      { label: 'Performance', href: '/performance' },
+      { label: 'GPU Support', href: '/gpu' },
+      { label: 'Changelog', href: 'https://manual.cp2k.org/trunk/changelog.html' },
+      { label: 'Foundation', href: '/foundation' },
+      { label: 'Funding', href: '/funding' },
+    ],
+  },
+  {
+    heading: 'For Users',
+    links: [
+      { label: 'User Manual', href: 'https://manual.cp2k.org' },
+      { label: 'Forum for Questions', href: '/howto/forum' },
+      { label: 'StackExchange', href: 'https://mattermodeling.stackexchange.com/questions/tagged/cp2k' },
+      { label: 'HOWTOs', href: '/howto' },
+      { label: 'Exercises', href: '/exercises' },
+      { label: 'Acronyms', href: 'https://manual.cp2k.org/trunk/acronyms.html' },
+      { label: 'FAQs', href: '/faq' },
+      { label: 'Tools', href: '/tools' },
+      { label: 'More Docs', href: '/docs' },
+    ],
+  },
+  {
+    heading: 'For Developers',
+    links: [
+      { label: 'Getting started', href: '/dev/starting' },
+      { label: 'Profiling', href: '/dev/profiling' },
+      { label: 'Debugging', href: '/dev/debugging' },
+      { label: 'Conventions', href: '/dev/codingconventions' },
+      { label: 'Regression testing', href: '/dev/regtesting' },
+      { label: 'Code Structure', href: '/dev/codestructure' },
+      { label: 'Dashboard', href: 'https://dashboard.cp2k.org' },
+      { label: 'Test Coverage', href: 'https://www.cp2k.org/static/coverage/' },
+      { label: 'Doxygen docs', href: 'https://doxygen.cp2k.org/index.html' },
+      { label: 'Issue tracker', href: 'https://github.com/cp2k/cp2k/issues' },
+      { label: 'GitHub repository', href: 'https://github.com/cp2k/cp2k' },
+      { label: 'Commit browser', href: 'https://github.com/cp2k/cp2k/commits' },
+      { label: 'Discussions', href: 'https://github.com/orgs/cp2k/teams/cp2k-developers' },
+      { label: 'Meetings', href: '/dev/meetings' },
+      { label: 'DBCSR', href: '/dbcsr' },
+      { label: 'Compiler support', href: 'https://github.com/cp2k/cp2k/wiki/Compiler-support' },
+      { label: 'More...', href: '/dev' },
+    ],
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="/media/cp2k_logo_100.png" />
+    <title>{title} — CP2K</title>
+    {description && <meta name="description" content={description} />}
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar" aria-label="Site navigation">
+        <a class="brand" href="/">
+          <img src="/media/cp2k_logo_300.png" alt="CP2K" width="160" height="160" />
+        </a>
+        {navSections.map((group) => (
+          <nav class="nav-group">
+            <h2>{group.heading}</h2>
+            <ul>
+              {group.links.map((link) => {
+                const isExternal = link.href.startsWith('http');
+                const isActive = !isExternal && link.href === currentPath;
+                return (
+                  <li>
+                    <a
+                      href={link.href}
+                      class={isActive ? 'active' : undefined}
+                      target={isExternal ? '_blank' : undefined}
+                      rel={isExternal ? 'noopener noreferrer' : undefined}
+                    >
+                      {link.label}
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
+        ))}
+      </aside>
+
+      <main class="content">
+        <h1>{title}</h1>
+
+        {movedTo && (
+          <div class="callout callout-info">
+            <span class="callout-label">Page Moved</span>
+            <p>
+              This page has moved to <a href={movedTo}>{movedTo}</a>.
+            </p>
+          </div>
+        )}
+
+        {!hideToc && tocHeadings.length > 1 && (
+          <nav class="toc" aria-label="Table of contents">
+            <strong>Contents</strong>
+            <ul>
+              {tocHeadings.map((h) => (
+                <li class={`depth-${h.depth}`}>
+                  <a href={`#${h.slug}`}>{h.text}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+
+        <article class="prose">
+          <slot />
+        </article>
+
+        <footer class="footer">
+          {lastModified && <span>Last modified: {lastModified}</span>}
+          <a href="/imprint">Imprint</a>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
