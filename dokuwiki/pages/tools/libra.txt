@@ -1,0 +1,6 @@
+====== Libra: Quantum-Classical Non-Adiabatic Dynamics ======
+
+  * [[ https://quantum-dynamics-hub.github.io/libra/index.html | Main Website ]]
+  * [[ https://github.com/Quantum-Dynamics-Hub/libra-code | Github Repository]]
+  * [[ https://quantum-dynamics-hub.github.io/libra-code/ | Documentation ]]
+  * [[ https://github.com/compchem-cybertraining/Tutorials_Libra | Tutorials ]]

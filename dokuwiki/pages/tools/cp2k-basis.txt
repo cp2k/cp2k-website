@@ -1,0 +1,10 @@
+====== cp2k-basis: Browse Basis-sets and Pseudos ======
+
+{{ :tools:cp2k-basis-logo.svg?nolink&200 |}}
+
+A library to parse CP2K basis sets and GTH pseudopotentials, which also comes with a webserver to find out and select a basis set and its matching pseudopotential for your CP2K calculations. More details here.
+
+  * Live version: https://cp2k-basis.pierrebeaujean.net/
+  * Documentation: https://pierre-24.github.io/cp2k-basis/
+  * Source code: https://github.com/pierre-24/cp2k-basis
+

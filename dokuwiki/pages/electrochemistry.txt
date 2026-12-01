@@ -1,0 +1,9 @@
+====== Electrochemistry with CP2K ======
+
+Understanding charge transfer at electrochemical interfaces requires consistent treatment of electronic
+energy levels in solids and in water at the same level of electronic structure theory.
+
+Insert reference [[doi>10.1103/PhysRevLett.116.086402]]
+
+Indeed, to be done by J. C. 
+

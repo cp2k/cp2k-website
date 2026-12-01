@@ -1,0 +1,9 @@
+====== SeeK-path: the k-path finder and visualizer ======
+
+{{ :tools:seekpath.png?nolink |}} 
+
+A web-tool that that provides band paths compatible with space group symmetry, and an interactive 3D visualizer. 
+
+As part of the output a CP2K [[inp>FORCE_EVAL/DFT/PRINT/BAND_STRUCTURE|BAND_STRUCTURE]] section is generated.
+
+Goto: https://www.materialscloud.org/work/tools/seekpath

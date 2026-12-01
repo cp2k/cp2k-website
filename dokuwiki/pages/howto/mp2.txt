@@ -1,0 +1,1 @@
+This page has been moved to: https://manual.cp2k.org/trunk/methods/post_hartree_fock/mp2.html

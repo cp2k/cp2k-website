@@ -1,0 +1,23 @@
+====== Exercises ======
+
+The following exercises are part of the the course [[| Advanced concepts of Physical Chemistry II: Statistical Mechanics and Molecular Simulations]] held at University Zürich during the spring semester 2019. 
+
+===== Exercise 0 =====
+
+[[installation| cp2k installation and shell environments]]
+
+[[login| login local cluster TCOPT2]]
+
+===== Exercise 1 =====
+
+[[EX01| Lennard-Jones liquids
+]]
+
+===== Exercise 2 =====
+[[EX02| Molecular Solutions]]
+
+
+===== Exercise 3 =====
+[[EX03| Nudged elastic band and free energy calculations]]
+
+

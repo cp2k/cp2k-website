@@ -1,0 +1,8 @@
+====== Linear scaling SCF ======
+
+{{ ls.jpg?800  |}}
+
+  * SCF = cubic scaling with N
+  * LS = linear scaling with N
+  * Increasing the filtering thershold yields energies more similar to SCF
+  * BUT with a cost : more expensvie calculation

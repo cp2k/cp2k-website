@@ -1,0 +1,27 @@
+====== Lecture 12 Solutions ======
+=== Dielectric Constant of Ice ===
+
+| Total number of samples | 1623057       |
+|Mean cell volume         | 3025.47 $Å^3$ |
+| Dielectric constant     | 168.41        |
+
+
+=== Thermal expansion coefficent ===
+{{ exp1.png?400 |}}
+
+→ $10^5$ Sampling Steps is too little \\ 
+{{ exp2.jpg?400 |}}
+
+Computation of the Thermal Expansion Coefficient: \\
+a) Volumetric Expansion:  \\
+$\alpha _V = \frac{1} {V_{273~K}}\times \frac{dV} {dT}$ \\
+$ \frac{dV} {dT}  =  slope = 0.7244~A^3~K^{-1} $ \\
+$ V_{273~K} = 3111.5 A^3 $ \\ 
+⇒ $\alpha _V = 2.4\times 10^{-4}$ \\
+
+
+b) Linear Expansion: \\
+$\alpha _L = \frac{1} {L_{273~K}}\times \frac{dL} {dT}$ \\
+$ \frac{dL} {dT}  =  slope = 0.00149~A~K^{-1} $ \\
+$ V_{273~K} = 13.5277 A $ \\ 
+ ⇒ $\alpha _L = 8.5 \times 10^{-5}$

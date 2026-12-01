@@ -1,0 +1,20 @@
+====== CP2K UK Users Meeting 2018 ======
+Material from the Firth Annual CP2K UK Users Meeting, held at Lincoln University on 12th January 2018.
+
+===== Slides =====
+
+  * {{events:2018_user_meeting:cp2k-uk-2018-bethune.pdf|Introduction & CP2K-UK Update}}, Iain Bethune
+  * {{https://ibethune.github.io/files/cp2k-uk-2018-kohanoff.pdf| Irradiation of matter from first-principles with CP2K: DNA and other applications}}, Jorge Kohanoff
+  * {{events:2018_user_meeting:cp2k-uk-2018-muller.pdf|Basis Set Testing}}, Tiziano Müller
+  * {{events:2018_user_meeting:cp2k-uk-2018-holmberg.pdf|Constrained DFT}}, Nico Holmberg
+  * {{events:2018_user_meeting:cp2k-uk-2018-chulkov.pdf|Transport Calculations via the NEGF method}}, Sergey Chulkov and Matt Watkins
+  * {{events:2018_user_meeting:cp2k-uk-2018-kantorovitch.pdf|System setup and Analysis with TETR and LEV00}}, Lev Kantorovitch
+
+
+
+===== Lightning Talks =====
+  * {{events:2018_user_meeting:cp2k-uk-2018-cox.pdf|Stephen Cox}}
+  * {{events:2018_user_meeting:cp2k-uk-2018-krzystyniak.pdf|Matthew Krzystyniak}}
+  * {{events:2018_user_meeting:cp2k-uk-2018-benoit.pdf|David Benoit}}
+  * {{events:2018_user_meeting:cp2k-uk-2018-martsinovich.pdf|Natalia Martsinovich}}
+ 

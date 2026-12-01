@@ -1,0 +1,19 @@
+====== Exercises ======
+
+The following exercises are part of the the course [[| Advanced concepts of Physical Chemistry II: Statistical Mechanics and Molecular Simulations]] held at University Zürich during the spring semester 2018. 
+
+===== Exercise 0 =====
+
+[[installation| cp2k installation and shell environments]]
+
+===== Exercise 1 =====
+
+  - [[l-j flu|Lennard-Jones liquids]]
+
+===== Exercise 2 =====
+
+  - [[mol sol|Molecular solutions]]
+
+===== Exercise 3 =====
+
+  - [[prot fol|Protein Folding in Solution]]

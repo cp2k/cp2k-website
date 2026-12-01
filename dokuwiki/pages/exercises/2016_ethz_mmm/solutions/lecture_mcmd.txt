@@ -1,0 +1,42 @@
+====== Molecular Dynamics (MD) and Monte Carlo (MC) ======
+
+  * In this exercise session you will have to run different simulations, by adopting the MD and MC Methods. 
+  * After the theory recap, we suggest you to equally distribute your time between all the tasks, so that you can have a try at both methods before the session ends.
+ 
+===== Ensemble averages =====
+Both MD and MC are used to calculate ensemble averages. For the canonical ensemble (constant number of particles $N$, volume $V$, and temperature $T$) the average of property $A$ is:
+
+$\langle A \rangle = 1/Q \int d\mathbf{r}^N d\mathbf{p}^N A(\mathbf{r}^N\mathbf{p}^N)exp[ -\mathcal{H}(\mathbf{r}^N\mathbf{p}^N)/{kT}]$.
+
+Here, $Q$ is the normalization (or **partition function**), $\mathcal{H}$ is Hamiltionian, $k$ is the Boltzmann constant, $\mathbf{r}^N$ and $\mathbf{p}$ are the coordinates and the momenta together forming the **phase space** $\{\mathbf{r}^N,\mathbf{p}^N\}$. Both $A$ and $\mathcal{H}$ depend on the position in the phase space. Thus, to get obtain reliable value of $\langle A \rangle$ we must sample the phase space extensively, i.e. probe $\langle A \rangle$ in many points and assign weight to these values (given by the exponent in the formula). 
+
+MD and MC are two common techniques to sample the phase space for different ensembles.
+
+===== Molecular Dynamics =====
+
+MD is based on solving classical equations of motion for a system of $N$ particles, for instance, Newton's equations:
+
+$-\nabla V_i = \mathbf{F}_i = m_i \mathbf{a}_i$,
+
+where $V_i$ = potential energy, $\mathbf{F}_i$ = force, $m_i$ = mass and $\mathbf{a}_i$ = acceleration for particle i. Potential $V_i$ can come from quantum mechanics or from classical force fields. Nuclei (atoms) thus move along classical trajectories in phase space.
+
+For the system obeying Newton's equations of motion, the total energy $E$ is conserved. Ensemble is known as **microcanonical**, or $NVE$. Number of particles (here, atoms) $N$ and volume $V$ are constant. 
+==== Other Ensembles ====
+  * $NVT$, or **canonical**: temperature $T$ is equilibrated using a thermostats;
+  * $NPT$: pressure $P$ is also equilibrated using a barostat;
+  * $\mu PT$: chemical potential $\mu$ is also equilibrated.
+Total energy $E$ is no more conserved, and equations of motion are modified.
+
+===== Monte Carlo Method =====
+Called after the Monte Carlo casino, MC method is a **stochastic** method for sampling the phase space, since the configurations are generated using random-number techniques, although not completely randomly. Popular MC algorithms are:
+  * impoortance sampling;
+  * Metropolis method.
+
+===== Free Energy Differences =====
+An important ensemble-average property is the Helmholz **free energy** $F$:
+
+$F = kT ln Q = U - TS$,
+
+where $U$ is internal energy and $S$ is entropy. $F$ is the state function for canonical ensemble. Thus, free energy differences between the two states is a measure of the propability of the transition. Due to increased flexibility and complexity of the phase space, free energy surfaces (FES) and profiles are more useful than potential energy surfaces (PES) for liquid systems, as FES takes entropy into account. Nevertheless, FES are applicable to any systems. 
+
+   

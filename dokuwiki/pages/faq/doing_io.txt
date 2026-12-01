@@ -1,0 +1,3 @@
+====== What is the correct way to write information to the screen? ======
+
+When writing output in cp2k, to the screen or a file, one should use a [[dev:printkey|printkey]]. 

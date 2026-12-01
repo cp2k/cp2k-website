@@ -1,0 +1,21 @@
+====== CP2K UK Users Meeting 2016 ======
+Material from the Third Annual CP2K UK Users Meeting, held at the King's College London on 22nd February 2016.
+
+===== Slides =====
+
+  * {{events:2016_user_meeting:cp2k-uk-2016-bethune.pdf|Introduction & CP2K-UK Update}}, Iain Bethune
+  * {{events:2016_user_meeting:cp2k-uk-2016-vandevondele.pdf|Summary of new & upcoming development in CP2K}}, Joost VandeVondele
+  * {{events:2016_user_meeting:cp2k-uk-2016-coudert.pdf|Dynamics of flexible nanoporous materials using CP2K Metadynamics}}, François-Xavier Coudert
+  * {{events:2016_user_meeting:cp2k-uk-2016-kraemer.pdf|Vibrational Analysis Calculations}}, Tobi Krämer
+  * {{events:2016_user_meeting:cp2k-uk-2016-tong.pdf|Filter Matrix Diagonalisation and RESP Charge Fitting}}, Lianheng Tong
+  * {{events:2016_user_meeting:cp2k-uk-2016-ling.pdf|Fast and reliable hybrid functional calculations using ADMM}}, Sanliang Ling
+
+
+===== Lightning Talks =====
+  * {{events:2016_user_meeting:cp2k-uk-2016-abbasiperez.pdf|David Abbasi-Perez}}
+  * {{events:2016_user_meeting:cp2k-uk-2016-carof.pdf|Antonie Carof}}
+  * {{events:2016_user_meeting:cp2k-uk-2016-chulkov.pdf|Sergey Chulkov}}
+  * {{events:2016_user_meeting:cp2k-uk-2016-fediai.pdf|Artem Fediai}}
+  * {{events:2016_user_meeting:cp2k-uk-2016-gao.pdf|David Gao}}
+  * {{events:2016_user_meeting:cp2k-uk-2016-paris.pdf|Chiara Paris}}
+  * {{events:2016_user_meeting:cp2k-uk-2016-perlt.pdf|Eva Perlt}}

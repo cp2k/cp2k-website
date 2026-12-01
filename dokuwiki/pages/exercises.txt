@@ -1,0 +1,53 @@
+====== Exercises ======
+
+This is a collection of exercises that were used for teaching courses. 
+
+
+  * [[ exercises:common:index | Exercises Collections ]]
+
+===== 2025 =====
+
+  * [[ exercises:2025_cp2k_crystallography:index | Computational Methods in Crystallography ]] (CECAM, EPFL)
+
+
+===== 2021 =====
+  * [[ exercises:2021_uzh_acpc2:index | Statistical Mechanics and Molecular Simulations ]] (UZH)
+
+
+===== 2020 =====
+  * [[ exercises:2020_uzh_acpc2:index | Statistical Mechanics and Molecular Simulations ]] (UZH)
+  * [[ https://pc2.uni-paderborn.de/teaching/trainings/hpc-user-trainings/specialized-courses/winter-school-on-electronic-structure-calculations/ | International Winter School on Electronic Structure Calculations]] (UPB,PC2)
+
+
+===== 2019 =====
+  * [[ exercises:2019_uzh_acpc2:index | Statistical Mechanics and Molecular Simulations ]] (UZH)
+  * [[ events:2019_cp2k_workshop_ghent:index| Introduction to CP2K ]] (Ghent University)
+  * [[ exercises:2019_conexs_newcastle:index | CONEXS Summer School]] (Newcastle University)
+
+===== 2018 =====
+  * [[ https://pc2.uni-paderborn.de/teaching/trainings/cp2k-tutorial/ | CP2K User Tutorial: "Computational Spectroscopy"]] (UPB,PC2)
+  * [[ exercises:2018_ethz_mmm:index | Molecular and Materials Modelling]] (ETHZ)
+  * [[ exercises:2018_uzh_acpc2:index | Statistical Mechanics and Molecular Simulations ]] (UZH)
+  * [[ events:2018_summer_school:index| CP2K-UK Summer School ]] (UoL,STFC)
+  * [[ exercises:2018_uzh_cmest:index | CHE437 Condensed Matter Electronic Structure Theory]] (UZH)
+
+===== 2017 =====
+  * [[ exercises:2017_ethz_mmm:index | Molecular and Materials Modelling]] (ETHZ)
+  * [[ exercises:2017_uzh_acpc2:index | Statistical Mechanics and Molecular Simulations]] (UZH)
+  * [[ exercises:2017_uzh_cp2k-tutorial:index | CP2K User Tutorial 2017 on "Advanced ab-initio MD methods"]] (UZH)
+  * [[ exercises:2017_uzh_cmest:index | CHE437 Condensed Matter Electronic Structure Theory]] (UZH)
+
+===== 2016 =====
+  * [[ events:2016_summer_school:index | CP2K Summer School 2016]]  (KCL)
+  * [[ exercises:2016_ethz_mmm:index | Molecular and Materials Modelling]] (ETHZ)
+  * [[ exercises:2016_uzh_cmest:index | CHE437 Condensed Matter Electronic Structure Theory]] (UZH)
+
+===== 2015 =====
+  * [[ exercises:2015_cecam_tutorial:index | CECAM 4th CP2K Tutorial]]  (CECAM-ETHZ)
+  * [[ exercises:2015_uzh_molsim:index | Molecular Simulations]]  (UZH)
+  * [[ exercises:2015_ethz_mmm:index | Molecular and Materials Modelling]] (ETHZ)
+  * [[ exercises:2015_pitt:index | A one day introduction to CP2K ]] (PITT)
+
+===== 2014 =====
+  * [[ exercises:2014_ethz_mmm:index   | Molecular and Materials Modelling]] (ETHZ)
+  * [[ exercises:2014_uzh_molsim:index | Molecular Simulations]] (UZH)

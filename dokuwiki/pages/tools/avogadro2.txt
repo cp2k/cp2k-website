@@ -1,0 +1,14 @@
+====== Input generator for Avogadro 2 ======
+
+[[http://www.openchemistry.org/projects/avogadro2/ | Avogadro 2]] is a chemical
+editor and visualization application, and also a set of reusable software
+libraries written in C++.
+
+Avogadro 2 already provides input generators for various quantum chemistry
+software such as [[http://www.msg.ameslab.gov/gamess/|GAMESS]] and
+[[http://www.nwchem-sw.org/|NWChem]]. Our goal is to provide support for
+generating CP2K input files.
+
+The source code is available at: [[https://github.com/infuniri/avogadrolibs-cp2k]].
+
+For questions contact [[https://github.com/tsubic | Tomislav Šubić]] or [[https://github.com/rivanvx | Vedran Miletić]].

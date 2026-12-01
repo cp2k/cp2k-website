@@ -1,0 +1,7 @@
+======Input generator and output visualizer for Avogadro 1======
+
+Libavogadro1cp2k is a C++ library providing an interactive CP2K input generator and output visualizer for Avogadro version 1.
+
+[[http://avogadro.cc/|Avogadro version 1]] is an advanced molecular editor and visualizer for closs-platform use.
+
+A precompiled binary for Windows (cp2kextension.dll) and the source code are available at: [[https://github.com/brhr-iwao/libavogadro1cp2k|https://github.com/brhr-iwao/libavogadro1cp2k]].

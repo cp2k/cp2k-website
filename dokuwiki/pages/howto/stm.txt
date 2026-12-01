@@ -1,0 +1,6 @@
+This is a tutorial given on 2015-06-08 during "the Physics Boat 2015" in Helsinki.
+
+  * All of the input files used in the example can be downloaded {{:howto:stm_tutorial_20150608.tgz|here}}.
+  * PDF of the tutorial slides can be downloaded {{:howto:phyiscs_on_boat_20150608.pdf|here}}.
+
+There are also related exercises given by the course Molecular and Materials Modelling held at ETH Zürich during the spring semester 2015: you can find it [[exercises:2014_ethz_mmm:simple_stm|here]]

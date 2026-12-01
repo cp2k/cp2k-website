@@ -1,0 +1,5 @@
+For up-to-date information about k-point sampling in CP2K see the following links:
+
+  * https://github.com/cp2k/cp2k/issues/4854
+  * https://manual.cp2k.org/trunk/methods/dft/k-points.html
+  * https://manual.cp2k.org/trunk/methods/dft/hartree-fock/ri_kpoints.html

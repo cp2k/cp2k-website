@@ -1,0 +1,43 @@
+====== Solutions for Lecture 1 ======
+The interaction between noble gas atoms is due to the van der Waals forces, and can be conveniently modeled via the Lennard-Jones potential. Therefore, it is particularly useful for noble gases, such as:
+[[ http://kcd-elements.tumblr.com/post/26219538018/02-helium | Helium ]]
+[[  http://kcd-elements.tumblr.com/image/26219393254 | Neon ]]
+[[ http://kcd-elements.tumblr.com/image/26219222116  | Argon ]]
+[[ http://kcd-elements.tumblr.com/image/26180597464  | Xenon ]]
+[[ http://kcd-elements.tumblr.com/image/26218613818  | Krypton ]]
+[[ http://kcd-elements.tumblr.com/image/26179689903  | Radon ]]
+
+===== Computation of the LJ curve =====
+
+What do the LJ parameters tell us?
+
+
+Analytical solution = find the minimum of the LJ curve. For this the derivative $ F(r) = -V'(r) $ of the LJ potential has to be calculated. Then one can set $ F(r) = 0$ from which then follows: $r = \sigma \sqrt[6]{2}$ and $r \approx 1.22*\sigma $.
+
+| {{ :exercises:2015_ethz_mmm:solutions:lj_curve.jpg?300 |}}  | {{ :exercises:2016_ethz_mmm:solutions:lj.jpg?300 |}} |
+
+^ Interaction ^ Results ^
+| Kr-Kr | $$ r_{min} = 4.04 Å ; ~~~ V_{min}=5.2\times10^{-4} a.u. $$  |
+| Ne-Ne | $$ r_{min} = 3.11 Å ;~~~ V_{min}=1.2\times10^{-4}~~~a.u. $$ |
+| Kr-Ne | $$ \epsilon = 77.85 ;~~~~ \sigma = 3.16  Å;~~~~ r_{min} = 3.54 Å  ~~~ V_{min}= 2.5 \times10^{-4} a.u. $$ |
+
+
+
+===== Geometry optimization =====
+
+  * Minimum energy configuration obtained for Kr-Kr interaction
+  * Geometry optimization successful for $ 1.0 Å < d < 4.0 Å $
+  * If the distance is too small, the calculation aborts because of the excessive atom overlap
+  * It the distance is too big, the interaction between the two atoms is too weak to for the optimization. The calculation proceeds but no optimization is performed. Convergence criteria can be altered to increase sensitivity. 
+
+{{ :exercises:2015_ethz_mmm:solutions:geopt_demo_curve.jpg?300 |}}
+
+===== NEB Method =====
+  * PATH 1 (dircet exchange) = $E_{act} = 0.0014~~~a.u. $ \\ 
+  * PATH 2 (coordinated rotation) = $E_{act} = 0.0010~~~a.u. $ \\
+  * Increase of replica number: higher resolution, higher computational cost
+  * Convergence Example (PATH 1) : 
+    * Time Evolution of NEB paths: initially fast, then levels off
+    * Why? Basically every replica is geometry optimized (converging shape of the curve) 
+
+| {{ :exercises:2015_ethz_mmm:solutions:profiles1.jpg?300 |}} | {{ :exercises:2015_ethz_mmm:solutions:convergence.jpg?300 |}} |

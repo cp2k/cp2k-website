@@ -1,0 +1,11 @@
+====== Linear scaling SCF ======
+
+
+{{ :exercises:2016_ethz_mmm:solutions:polymer_box.jpg?800 |}}
+
+{{:exercises:2016_ethz_mmm:solutions:ls_scf.jpg?1000|}} 
+
+  * SCF = cubic scaling with N
+  * LS = linear scaling with N
+  * Increasing the filtering thershold yields energies more similar to SCF
+  * BUT with a cost : more expensvie calculation

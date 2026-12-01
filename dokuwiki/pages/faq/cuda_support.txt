@@ -1,0 +1,4 @@
+====== Which parts of CP2K are CUDA-accelerated? ======
+
+Have a look at our [[:gpu | GPU page]] as well as [[howto:compile_with_cuda | this howto ]].
+

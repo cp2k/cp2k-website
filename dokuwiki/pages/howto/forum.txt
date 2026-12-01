@@ -1,0 +1,20 @@
+====== How to Access the User Forum ======
+
+You can ask questions about CP2K usage in our Google Group. To join the group do the following:
+
+
+
+
+===== Step 1: Goto our Google Group ===== 
+[[https://groups.google.com/group/cp2k |{{ button_goto-google-groups.png?nolink |}}]]
+
+If you can not access Google Groups, e.g. due to censorship, then see our **[[https://lists.cp2k.org/listinfo/cp2k-user | read-only mirror]]** and its **[[https://lists.cp2k.org/archives/cp2k-user/|archive]]**.
+
+===== Step 2: Sign in with your Google account ===== 
+{{ :cp2k_groups_registration_new1.png?nolink&600 |}}
+
+===== Step 3: Apply to join and wait for approval ===== 
+
+{{ :cp2k_groups_registration_new2.png?nolink&600 |}}
+
+

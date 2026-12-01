@@ -1,0 +1,25 @@
+====== Molecular orbitals of Ethene ======
+$E_\text{gap}= 0.5518 \,\mathrm{a.u.} = 15.016 \,\mathrm{eV} = 346.28 \, \mathrm{kcal}\cdot \mathrm{mol}^{-1} = 1448.8 \, \mathrm{kJ}\cdot \mathrm{mol}^{-1}$
+
+
+{{:exercises:2016_ethz_mmm:solutions:ethylene_bonding.jpg?800|}}
+
+{{:exercises:2016_ethz_mmm:solutions:plot_homo-lumo.jpg?800|}}
+
+
+
+^ #  ^   type        ^ Occ. ^ Energy [a.u.] ^ Energy [eV]   ^ Isosurface Image                                            ^
+| 01 |               | 2    |    -11.225313 |  -305.4519920 |                                                             |
+| 02 |               | 2    |    -11.223656 |  -305.4069034 |                                                             |
+| 03 |               | 2    |     -1.028911 |   -27.9976972 |                                                             |
+| 04 |               | 2    |     -0.783387 |   -21.3167436 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_04.jpg?200}} |
+| 05 |               | 2    |     -0.642344 |   -17.4788225 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_05.jpg?200}} |
+| 06 |               | 2    |     -0.574918 |   -15.6440937 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_06.jpg?200}} |
+| 07 |               | 2    |     -0.505229 |   -13.7477863 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_07.jpg?200}} |
+| 08 | HOMO, $\pi$   | 2    |     -0.370895 |   -10.0924238 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_08.jpg?200}} |
+| 09 | LUMO, $\pi^*$ | 0    |      0.180942 |     4.9236127 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_09.jpg?200}} |
+| 10 |               | 0    |      0.260861 |     7.0982886 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_10.jpg?200}} |
+| 11 |               | 0    |      0.292232 |     7.9519249 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_11.jpg?200}} |
+| 12 |               | 0    |      0.310170 |     8.4400358 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_12.jpg?200}} |
+| 13 |               | 0    |      0.390222 |    10.6183308 | {{:exercises:2015_ethz_mmm:solutions:ethene_mo_13.jpg?200}} | 
+

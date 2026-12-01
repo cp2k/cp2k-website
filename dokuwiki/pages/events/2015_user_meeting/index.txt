@@ -1,0 +1,22 @@
+====== CP2K UK Users Meeting 2015 ======
+Material from the Second Annual CP2K UK Users Meeting, held at the King's College London on 6th February 2015.
+
+===== Slides =====
+
+  * {{events:2015_user_meeting:cp2k-uk-2015-bethune.pdf|Introduction & CP2K-UK Update}}, Iain Bethune
+  * {{events:2015_user_meeting:cp2k-uk-2015-gu.pdf|Excess electron localization and the associated strand breaks of DNA - a method survey}}, Bin Gu, Jorge Kohanoff
+  * {{events:2015_user_meeting:cp2k-uk-2015-hutter.pdf| CP2K Overview & future plans}}, Jürg Hutter
+  * {{events:2015_user_meeting:cp2k-uk-2015-ling.pdf|Efficient & Reliable Hybrid DFT Calculations with ADMM}}, Sanliang Ling, Ben Slater
+  * {{events:2015_user_meeting:cp2k-uk-2015-tong.pdf|Filter Matrix Diagonalisation}}, Lianheng Tong
+  * {{events:2015_user_meeting:cp2k-uk-2015-gao.pdf|QM/MM 2D Embedding and Applications}}, David Gao ({{events:2015_user_meeting:qmmm.tar.gz|Example Files}})
+
+
+
+===== Lightning Talks =====
+  * {{events:2015_user_meeting:cp2k-uk-2015-dellepiane.pdf|Msssimo Delle Piane}}
+  * {{events:2015_user_meeting:cp2k-uk-2015-jarvis.pdf|Sam Jarvis}}
+  * {{events:2015_user_meeting:cp2k-uk-2015-lee.pdf|Christopher Lee}}
+  * {{events:2015_user_meeting:cp2k-uk-2015-mercy.pdf|Maxime Mercy}}
+  * {{events:2015_user_meeting:cp2k-uk-2015-miletic.pdf|Vedran Miletic}}
+  * {{events:2015_user_meeting:cp2k-uk-2015-terranova.pdf|Umberto Terranova}}
+  * {{events:2015_user_meeting:cp2k-uk-2015-zhang.pdf|Chao Zhang}}

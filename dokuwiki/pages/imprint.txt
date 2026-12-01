@@ -1,0 +1,10 @@
+====== Imprint ======
+CP2K Foundation
+
+c/o Prof. Dr. Jürg Hutter\\
+Winterthurerstrasse 190\\
+8057 Zürich\\
+Switzerland
+
+Phone: +41 44 635 44 91\\
+Email: [[foundation@cp2k.org]]

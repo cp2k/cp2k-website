@@ -1,0 +1,107 @@
+====== Quickstep ======
+
+
+===== Goals =====
+
+{{lumo.png }}
+
+Provide a freely available computer code to perform accurate and efficient DFT
+calculations on large, complex systems such as e.g.  liquids, crystals,
+proteins and interfaces. Both static property calculations   (such as spectra
+computed with TDDFT or as derivative properties of the total   energy) and
+dynamical properties (e.g. diffusion, based on molecular   dynamics) are possible.
+
+
+Shown on the left is a representation of the lowest unoccupied molecular orbital
+(LUMO) of a sample 256 water molecules (see also our [[#picture gallery]]).
+
+Quickstep is [[download | a part of CP2K]].
+
+
+===== Methods =====
+The following is an incomplete list of the methods that provide the core of the
+Quickstep (QS) code. More complete information can be found in the [[#references]].
+
+
+==== GPW ====
+Quickstep is based on the Gaussian and plane waves method (GPW) and its augmented
+extension (GAPW). Central in this approach is a dual basis of atom centred
+Gaussian orbitals and plane waves  (regular grids). The former is used to
+represent the wave functions and e.g. the Kohn-Sham matrix, whereas the latter
+is used to represent the electronic density. The key advantages are:
+
+  * A compact representation of the wave function, only relatively few basis functions per atom are needed as compared to plane wave representations. This allows for memory friendly and efficient algorithms.
+
+  * The matrix representation of the Kohn-Sham matrix and density matrix become sparse with increasing system size, allowing for linear scaling methods to perform the density matrix optimisation.
+    
+  * Linear scaling computation of the Kohn-Sham energy and matrix is readily achieved using screening techniques and Fast Fourier Transforms to compute the Hartree energy.
+
+==== The Orbital Transformation Method ====
+The orbital transformation (OT) method is a direct minimisation scheme that
+allows for efficient wave function  optimisation. It is, especially for large
+systems and large basis sets, significantly faster than diagonalisation/DIIS
+based methods, and is guaranteed to converge. Even though it scales cubically
+with system size, approx. 1000 atoms (20k-30k basis functions) can be studied
+fairly easily.
+
+
+==== MD ====
+Ab initio molecular dynamics simulations based on the Born-Oppenheimer approach
+can be performed and  are made efficient using a density matrix extrapolation scheme.
+
+
+===== Some results =====
+
+==== Accuracy ====
+
+{{ distances.png }}
+
+Maintaining good accuracy throughout is an important target, and a sequence of
+systematically improving basis sets for use with the
+[[http://sourceforge.net/p/cp2k/code/HEAD/tree/trunk/potentials/Goedecker/|Goedecker-Teter-Hutter pseudopotentials]]
+has been constructed. The picture on the left shows that nearly perfect agreement
+with a fully converged benchmark method (NUMOL) can be obtained.
+
+
+==== Efficiency ====
+{{ jump-ot-mdstep.png }}
+Good efficiency can be obtained both in serial and in parallel on a wide range of architectures, including common desktop PCs. Shown on the left is are benchmark calculations on a Power4+ parallel supercomputer, where the time per MD step is shown for samples of liquid water (PBC) with a TZV2P basis set (a maximum of approx. 40000 basis functions) using high quality convergence settings. The dashed lines indicate ideal scaling.
+
+
+==== Stable Molecular Dynamics ====
+
+{{ const_of_motion.png }}
+
+Stable Born-Oppenheimer molecular dynamics can be performed efficiently, and a good conservation of the constant of motion is obtained. This is shown on the left for a 10ps NVE simulation of a sample of 64 water molecules at room temperature. The upper line is the ionic kinetic energy and the lower line is the constant of motion (total energy).
+
+More soon ...
+
+
+===== Picture Gallery =====
+
+Just nice pictures of systems that have been treated with Quickstep.
+
+== A DNA crystal (2 x 16 base pairs). ==
+{{ dna_small.png }}
+
+
+== A C540 bucky ball and one of its electronic states. ==
+{{ c540_small.png }}
+
+
+===== References =====
+  * CP2K: An electronic structure and molecular dynamics software package - Quickstep: Efficient and accurate electronic structure calculations, T. D. Kühne et al. [[https://doi.org/10.1063/5.0007045 | J. Chem. Phys. 152, 194103 (2020)]]
+
+  * Quickstep: fast and accurate density functional calculations using a mixed Gaussian and plane waves approach, J. VandeVondele, M. Krack, F. Mohamed, M. Parrinello, T. Chassaing and J. Hutter, [[doi>10.1016/j.cpc.2004.12.014| Comp. Phys. Comm. 167, 103 (2005)]].
+
+  * Quickstep: Make the atoms dance, M. Krack and M. Parrinello, [[https://juser.fz-juelich.de/record/41817/files/NIC210438.pdf| Forschungszentrum Jülich, NIC Series, Vol. 25, 29 (2004)]].
+  
+  * An efficient orbital transformation method for electronic structure calculations, J. VandeVondele and J. Hutter, [[doi>10.1063/1.1543154| J. Chem. Phys. 118, 4365 (2003)]].
+  
+  * All-electron ab-initio molecular dynamics, M. Krack and M. Parrinello, [[doi>10.1039/b001167n| Phys. Chem. Chem. Phys. 2, 2105 (2000)]].
+  
+  * The Gaussian and augmented-plane-wave density functional method for ab initio molecular dynamics simulations, G. Lippert, J. Hutter, and M. Parrinello, [[doi>10.1007/s002140050523| Theor. Chem. Acc. 103, 124 (1999)]].
+
+  * A hybrid Gaussian and plane wave density functional scheme, G. Lippert, J. Hutter, and M. Parrinello [[https://www.tandfonline.com/doi/abs/10.1080/002689797170220|Mol. Phys. 92, 477 (1997)]].
+
+

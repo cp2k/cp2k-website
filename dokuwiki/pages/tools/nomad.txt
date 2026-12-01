@@ -1,0 +1,5 @@
+====== the NOMAD Repository ======
+
+The NOMAD Repository ( https://repository.nomad-coe.eu ) offers uploading, downloading, sharing, assigning DOIs, and more. Storing is guaranteed for at least 10 years. Nomad supports CP2k and its users.
+
+{{:tools:2017-02-21_nomad_logo_supported_by.png?direct&400|}}

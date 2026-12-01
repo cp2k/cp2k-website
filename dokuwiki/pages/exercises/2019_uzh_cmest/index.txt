@@ -1,0 +1,17 @@
+
+
+
+====== Exercises ======
+
+The following exercises are part of the the course [[https://studentservices.uzh.ch/uzh/anonym/vvz/index.html#/details/2019/003/SM/50806223 | CHE 437 Condensed Matter Electronic Structure Theory]] held at University Zürich during the fall semester 2019. 
+
+If you have any questions related to the courses or exercise, please send email to teaching assistants [[jinggang.lan@uzh.ch|Jinggang Lan]] , or [[michela.pauletti@uzh.ch|Michela Pauletti]]  or come to office 34K24.
+
+[[faq|Frequently Asked Questions]]
+
+
+
+===== Exercise 0 =====
+
+  - [[login|Login and running commands]]
+hand-in date: TBA

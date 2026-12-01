@@ -1,0 +1,42 @@
+===== Bond Strength =====
+
+
+**Q1**: Report the values of the bond length and force constants
+| | Bond Length (parametrized)| Force Constant (parametrized)|
+| C2H2 | 1.181 (1.181) | 985.4 (986.2) |
+| C2H4 | 1.325 (1.324) | 591.1 (589.7) | 
+
+{{:exercises:2016_ethz_mmm:solutions:c2h4.png?300|}} {{:exercises:2016_ethz_mmm:solutions:c2h2.png?300|}}
+
+**Q2**:Discuss these values 
+Triple bonds (C2H2) are parametrized with a higher force constant and lower bond length
+
+===== Ramachandran Plot =====
+
+  * Useful tool to asses the range of stability of a peptide chain (backbone structure of proteins).
+  * It shows the energy of a structure, as a function of the value of the two characteristic torsional angles (Φ,φ) for proteins ⇒ It can tell us how many possible protein configurations we have (i.e. how many energy minima in the plot)
+  * It is obtained via CONSTRAINED energy calculations: i.e. computing the system energy at fixed values of the angles (Φ,φ)
+  * In our case it clearly shows TWO energy minima (red zones) ⇒ two configurations are possible 
+
+| Configuration | psi | phi |
+| A | -120 | 90 | 
+| B | 80 | -60 | 
+ 
+
+{{:exercises:2016_ethz_mmm:solutions:screenshot_from_2016-04-19_16_53_21.png?500|}}
+
+
+===== Conversion from A to B  =====
+
+  * The Ramachandran Plot gives us an idea of the possible geometries. But we obtained information with a constrained approximation.
+  * For a better evaluation of the stability we have to chose an initial configuration close to the minimum (i.e. the one in the Ramachandran calculation with minimal energy) and re-optimize it without any constraint.
+  * This is why at the beginning of part 3 we re-optimize the A,B geometries
+
+| Configuration | psi | phi | Energy (a.u.)|
+| A | -80 | 83 | -0.129 |
+| B | 70 | -61 | -0.123|
+
+  * We can convert from A to B by slowly changing the values of the two angles.
+  * What we do: change at first  Φ , multiplying it by various weighting factors (0.2,0.4,2,4).
+  * Then for every new value of  Φ , we gradually modify φ (from ~ -61 to ~83 degrees).
+{{:exercises:2016_ethz_mmm:solutions:screenshot_from_2016-04-19_17_15_55.png?400|}}

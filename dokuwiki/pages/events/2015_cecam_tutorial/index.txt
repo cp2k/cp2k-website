@@ -1,0 +1,23 @@
+====== 4th CP2K CECAM Tutorial ======
+The 4th CP2K Tutorial was held from August 31, 2015 to September 4, 2015 at ETH Zürich.\\
+More information can be found on the **[[http://www.cecam.org/workshop-1122.html|CECAM event page]]**.
+Besides the lectures listed below, there were also **[[exercises:2015_cecam_tutorial:index|Exercises]]**.
+
+
+===== Lecture Notes =====
+
+  * {{events:2015_cecam_tutorial:bethune_cp2k_introduction.pdf|CP2K: Introduction and Orientation}}, Iain Bethune
+  * {{events:2015_cecam_tutorial:iannuzzi_gpw_gapw_b.pdf|The GPW and GAPW Methods}}, Marcella Iannuzzi
+  * {{events:2015_cecam_tutorial:tong_qsscf.pdf|SCF and DBCSR Related Methods}}, Lianheng Tong
+  * {{events:2015_cecam_tutorial:watkins_optimization.pdf|Geometry and Cell Optimization}}, Matt Watkins
+  * {{events:2015_cecam_tutorial:hutter_bomd.pdf|Ab initio Molecular Dynamics}}, Jürg Hutter
+  * {{events:2015_cecam_tutorial:hahn_mdensembles.pdf|MD Ensemble and Thermostats}}, Konstanze Hahn 
+  * {{events:2015_cecam_tutorial:watkins_ff.pdf|Force Fields in CP2K}}, Matt Watkins
+  * {{events:2015_cecam_tutorial:ling_basis_pseudo.pdf|Optimization of Pseudopotential and Basis Set}}, Sanliang Ling
+  * {{events:2015_cecam_tutorial:ling_vdw.pdf|Van der Waals corrected DFT}}, Sanliang Ling
+  * {{events:2015_cecam_tutorial:ling_hybrids.pdf|Hybrid functionals in CP2K}}, Sanliang Ling
+  * {{events:2015_cecam_tutorial:wilhelm_posthf.pdf|Post HF: MP2 and RPA in CP2K}}, Jan Wilhelm
+  * {{events:2015_cecam_tutorial:bethune_cp2k_parallel.pdf|CP2K Parallelisation and Optimisation}}, Iain Bethune
+  * {{events:2015_cecam_tutorial:iannuzzi_spectroscopy_b.pdf|Some Tools for Spectroscopy}}, Marcella Iannuzzi
+  * {{events:2015_cecam_tutorial:iannuzzi_fe_calc_b.pdf|Sampling FES by MD}}, Marcella Iannuzzi
+  * {{events:2015_cecam_tutorial:VandeVondele_linear_scaling.pdf|Linear Scaling}}, Joost VandeVondele

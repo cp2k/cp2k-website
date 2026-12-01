@@ -1,0 +1,24 @@
+====== CONEXS Summer School ======
+
+Exercises and slides for the CONEXS summer school at Newcastle University, 10-12 September 2019
+
+===== Slides =====
+
+{{:exercises:2019_conexs_newcastle:xas_tdp_conexs.pdf | Linear-response TDDFT for XAS}}
+
+{{:exercises:2019_conexs_newcastle:conexs_xps_md.pdf | XPS, XES, and AIMD}}
+
+{{:exercises:2019_conexs_newcastle:conexs_fernanda.pdf | DFT and XAS}}
+
+
+
+===== Exercises =====
+
+   - [[ex0| Connecting to the cluster]]
+   - [[ex1| Single H$_2$O molecule: DFT basics]]
+   - [[ex2| Trimethylaluminium Al$_2$(CH$_3$)$_6$: LR-TDDFT for XAS]]
+   - [[ex3| MgS and MgO: Periodic systems and XAS]]
+   - [[ex4| Liquid water: Spectra broadening and MD  ]]
+   
+
+
