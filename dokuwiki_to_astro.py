@@ -915,6 +915,8 @@ def main() -> None:
         strip_title_h1=True,
     )
 
+    if OUTPUT_WIKI_DIR.exists():
+        shutil.rmtree(OUTPUT_WIKI_DIR)
     OUTPUT_WIKI_DIR.mkdir(parents=True, exist_ok=True)
     converted_count = 0
 

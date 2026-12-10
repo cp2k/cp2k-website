@@ -2,19 +2,23 @@
 import 'katex/dist/katex.min.css';
 import '../styles/global.css';
 
-interface Props {
+interface LayoutMeta {
   title: string;
   description?: string;
   movedTo?: string;
   lastModified?: string;
 }
 
+interface Props extends Partial<LayoutMeta> {
+  frontmatter?: LayoutMeta;
+}
+
 const {
-  title,
+  title = 'CP2K',
   description,
   movedTo,
   lastModified,
-} = Astro.props;
+} = Astro.props.frontmatter ?? Astro.props;
 
 const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
 
