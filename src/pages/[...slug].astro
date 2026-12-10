@@ -13,13 +13,6 @@ export async function getStaticPaths() {
     props: { entry: CollectionEntry<'wiki'> };
   }> = [];
 
-  const homeEntry =
-    entries.find((e) => e.data.dokuwikiId === 'about') ??
-    entries.find((e) => e.data.dokuwikiId === 'start');
-  if (homeEntry) {
-    paths.push({ params: { slug: undefined }, props: { entry: homeEntry } });
-  }
-
   for (const entry of entries) {
     const pid = entry.data.dokuwikiId;
     const slug = pid.replace(/:/g, '/');

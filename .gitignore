@@ -1,6 +1,7 @@
 # Build & Astro output
 dist/
 .astro/
+src/content/wiki/
 
 # Dependencies
 node_modules/
