@@ -43,16 +43,14 @@ interface Props {
 }
 
 const { entry } = Astro.props;
-const { Content, headings } = await render(entry);
+const { Content } = await render(entry);
 ---
 
 <WikiLayout
   title={entry.data.title}
   description={entry.data.description}
   movedTo={entry.data.movedTo}
-  hideToc={entry.data.hideToc}
   lastModified={entry.data.lastModified}
-  headings={headings}
 >
   <Content />
 </WikiLayout>
