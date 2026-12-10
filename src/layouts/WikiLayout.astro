@@ -1,5 +1,4 @@
 ---
-import type { MarkdownHeading } from 'astro';
 import 'katex/dist/katex.min.css';
 import '../styles/global.css';
 
@@ -7,21 +6,16 @@ interface Props {
   title: string;
   description?: string;
   movedTo?: string;
-  hideToc?: boolean;
   lastModified?: string;
-  headings?: MarkdownHeading[];
 }
 
 const {
   title,
   description,
   movedTo,
-  hideToc = false,
   lastModified,
-  headings = [],
 } = Astro.props;
 
-const tocHeadings = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
 const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
 
 const navSections = [
@@ -131,19 +125,6 @@ const navSections = [
               This page has moved to <a href={movedTo}>{movedTo}</a>.
             </p>
           </div>
-        )}
-
-        {!hideToc && tocHeadings.length > 1 && (
-          <nav class="toc" aria-label="Table of contents">
-            <strong>Contents</strong>
-            <ul>
-              {tocHeadings.map((h) => (
-                <li class={`depth-${h.depth}`}>
-                  <a href={`#${h.slug}`}>{h.text}</a>
-                </li>
-              ))}
-            </ul>
-          </nav>
         )}
 
         <article class="prose">

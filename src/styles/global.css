@@ -93,24 +93,6 @@ a:hover {
   border-bottom: 1px solid var(--border);
 }
 
-.toc {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  padding: 0.85rem 1.1rem;
-  margin: 1.25rem 0;
-  font-size: 0.9rem;
-}
-
-.toc ul {
-  margin: 0.4rem 0 0;
-  padding-left: 1.25rem;
-}
-
-.toc li.depth-3 {
-  margin-left: 1rem;
-}
-
 .prose img {
   max-width: 100%;
   height: auto;
