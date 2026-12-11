@@ -1,1 +1,0 @@
-This how-to page has been replaced by [[howto:compile_on_macos|Compile CP2K on macOS]].

@@ -5,6 +5,8 @@ import { defineConfig } from 'astro/config';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 
+const redirects = JSON.parse(fs.readFileSync(new URL('./src/redirects.json', import.meta.url), 'utf8'));
+
 function walkFiles(dir, results = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
@@ -63,14 +65,23 @@ function relativeLinks() {
 
           const updated =
             ext === '.html'
-              ? content.replace(
-                  /<(?:a|link|img|script|source|iframe|video|audio|embed|object|area)\b[^>]*>/gi,
-                  (tag) =>
-                    tag.replace(
-                      /\b(href|src)=(["'])(\/[^"']*)\2/gi,
-                      (_m, attr, quote, url) => `${attr}=${quote}${toRelative(distDir, fromDir, url)}${quote}`,
-                    ),
-                )
+              ? content
+                  .replace(
+                    /<(?:a|link|img|script|source|iframe|video|audio|embed|object|area)\b[^>]*>/gi,
+                    (tag) =>
+                      tag.replace(
+                        /\b(href|src)=(["'])(\/[^"']*)\2/gi,
+                        (_m, attr, quote, url) => `${attr}=${quote}${toRelative(distDir, fromDir, url)}${quote}`,
+                      ),
+                  )
+                  .replace(
+                    /<meta\b[^>]*http-equiv=(["'])refresh\1[^>]*>/gi,
+                    (tag) =>
+                      tag.replace(
+                        /\b(content=(["'])\d+;\s*url=)(\/[^"']*)\2/gi,
+                        (_m, prefix, quote, url) => `${prefix}${toRelative(distDir, fromDir, url)}${quote}`,
+                      ),
+                  )
               : content.replace(
                   /url\((["']?)(\/[^)"']*)\1\)/gi,
                   (_m, quote, url) => `url(${quote}${toRelative(distDir, fromDir, url)}${quote})`,
@@ -87,6 +98,7 @@ function relativeLinks() {
 
 export default defineConfig({
   site: 'https://www.cp2k.org',
+  redirects,
   integrations: [relativeLinks()],
   markdown: {
     remarkPlugins: [remarkMath],

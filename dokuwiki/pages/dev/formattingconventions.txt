@@ -1,3 +1,0 @@
-====== Code Formatting Conventions and Prettify Tool ======
-
-This page has been moved to [[https://manual.cp2k.org/trunk/development/code-formatting.html]]

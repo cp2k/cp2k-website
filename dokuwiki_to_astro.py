@@ -905,8 +905,14 @@ def main() -> None:
         for k in range(1, len(parts)):
             parent_namespaces.add(":".join(parts[:k]))
 
+    known_pages = set(page_files.keys())
+    redirects_file = REPO_ROOT / "src" / "redirects.json"
+    if redirects_file.exists():
+        for route in json.loads(redirects_file.read_text(encoding="utf-8")):
+            known_pages.add(route.strip("/").replace("/", ":"))
+
     conv = DokuWikiToAstroConverter(
-        all_pages=set(page_files.keys()),
+        all_pages=known_pages,
         page_titles=page_titles,
         site_domain=SITE_DOMAIN,
         media_url_prefix=MEDIA_URL_PREFIX,
