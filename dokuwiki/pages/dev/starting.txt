@@ -1,3 +1,0 @@
-====== Starting development ======
-
-This page has been moved to [[https://manual.cp2k.org/trunk/development/onboarding.html]]
