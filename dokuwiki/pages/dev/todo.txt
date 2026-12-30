@@ -39,9 +39,6 @@ Some of them may be suitable for one or more [[https://developers.google.com/ope
   * Setup a regtester with the [[https://www.pgroup.com/products/community.htm|PGI Community Edition Compiler]].
   * Performance regression testing. Requires an empty machine for reproducibility. Test each kernel (FFT, LA, grid,...) in different regimes (compute-, communication-, overhead-bound).
 
-====== Wiki ======
-  * Add support for CP2K input-files to [[https://github.com/GeSHi/|GeSHi]], which is what DokuWiki uses for syntax highlighting.
-
 ====== Dev Tools ======
   * A Fortran parser library for Python. As a starting point one could take the [[https://gcc.gnu.org/viewcvs/gcc/trunk/gcc/fortran/parse.c?view=markup | parser from gfortran]] and extend it to preserve white spaces. Alternatively, one could try to get the [[http://fortran-parser.sourceforge.net/ | Open Fortran Parser ]] to work with CP2K. A third option would be to improve the [[https://github.com/llvm-flang/flang|Fortran frontend for LLVM]]. Such a parser library would allow for advanced tools like:
     * static code analysis
